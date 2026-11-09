@@ -35,7 +35,7 @@
   });
 
   // Contact form: sends enquiries to Formspree, then shows the site's own thank-you page
-  var thankYou = new URL('../../thank-you.html', document.currentScript.src).href;
+  var thankYou = '/thank-you';
   document.querySelectorAll('[data-contact-form]').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();

@@ -25,3 +25,24 @@ Push this folder to a repository, then enable Pages (Settings → Pages → Depl
 - `assets/css/styles.css`, `assets/js/main.js`
 
 Long-form copy was generated from service-content.js and course-content.js.
+
+## URLs
+
+The site is hosted on Cloudflare Pages, which serves `/about-us.html` at `/about-us` and redirects the `.html` version. Always use the clean URL:
+
+- Internal links: root-relative, no `.html` (`/about-us`, `/marketing-services/seo-services`, `/` for home).
+- Canonical tags, `og:url`, structured data and `sitemap.xml`: `https://www.icemediagroup.co.uk/about-us` (no `.html`, never `/index.html`).
+
+## Pre-launch / pre-deploy SEO checklist
+
+Run through this before launching a new site from this template or deploying large changes.
+
+- [ ] Canonical tags use the clean final URL (https, www, no `.html`).
+- [ ] `sitemap.xml` lists only clean https://www URLs that return 200.
+- [ ] No internal links to `.html` pages or `/index.html` (`grep -rn '\.html"' --include=*.html .` should only show external URLs).
+- [ ] Cloudflare: SSL/TLS > Edge Certificates > Always Use HTTPS is on.
+- [ ] Cloudflare: Redirect Rule sends the non-www host to `https://www.<domain>${path}` with a 301, keeping the query string.
+- [ ] Every image under 100 KB, max 1600px wide, with width and height attributes.
+- [ ] Every `<title>` is 60 characters or under.
+- [ ] Every meta description is 150 characters or under.
+- [ ] After deploying: purge the Cloudflare cache, re-crawl in Ahrefs Site Audit and resubmit the sitemap in Google Search Console.
