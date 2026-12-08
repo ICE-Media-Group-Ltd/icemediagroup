@@ -270,9 +270,6 @@ textarea.input{min-height:120px;resize:vertical}
 .seg input{accent-color:var(--navy)}
 .seg label:has(input:checked){background:var(--navy);color:#fff}
 .form-note{font-size:13px}
-.form-done{display:none}
-.form.sent .form-fields{display:none}
-.form.sent .form-done{display:block}
 
 /* legal pages */
 .legal{max-width:760px}
