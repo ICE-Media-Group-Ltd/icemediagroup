@@ -282,6 +282,10 @@ textarea.input{min-height:120px;resize:vertical}
 .legal th{text-align:left;background:var(--navy);color:#fff;padding:10px 12px}
 .legal td{padding:10px 12px;border-bottom:var(--rule) solid var(--grey);vertical-align:top}
 .table-scroll{overflow-x:auto}
+.compare{width:100%;min-width:760px;border-collapse:collapse;font-size:16px}
+.compare th{text-align:left;background:var(--navy);color:#fff;padding:14px 16px;font-weight:900}
+.compare td{padding:16px;border-bottom:var(--rule) solid var(--grey);vertical-align:top;line-height:1.5}
+.compare td:first-child a{font-weight:900;color:var(--navy)}
 .updated{font-size:14px;font-weight:700;color:var(--ink);margin-top:16px}
 
 /* sitemap */
